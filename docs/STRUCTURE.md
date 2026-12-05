@@ -31,6 +31,7 @@ docs/
 ├── runbooks/              One page per alert; linked from runbook_url       ← templates/runbook.md
 ├── experiments/           Chaos experiments (hypothesis before injection)   ← templates/chaos-experiment.md (phase 7)
 ├── postmortems/           Incidents and failed experiments                  ← templates/postmortem.md (phase 7)
+├── evidence/              Proof per phase: text output preferred, screenshots for UIs only (see evidence/README.md)
 ├── templates/             Blank templates; copy, don't edit
 └── JOURNAL.md             Session log
 ```
