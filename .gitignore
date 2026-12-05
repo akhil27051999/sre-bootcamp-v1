@@ -36,4 +36,4 @@ vagrant/.vagrant
 *.key
 
 .venv/
-migrations/
+CLAUDE.local.md
